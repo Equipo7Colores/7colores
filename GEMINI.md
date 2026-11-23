@@ -35,15 +35,21 @@ Documento de instrucciones, contexto y bitácora técnica de desarrollo para Ant
 
 ## 4. Equipo Profesional Acreditado (`#equipo`)
 1. **Lic. Adriana Griselda Rotela** — Directora Institucional / Terapista Ocupacional
-   - MN 970 · MP 100802 · RNP 264977
+   - M.N. 970 | M.P. 100802
 2. **Lic. Mónica Susana Belottini** — Terapista Ocupacional / Estimulación Temprana
-   - MN 1166 · MP 762 (Integración Sensorial, Floortime, CAA, Neurodesarrollo)
+   - M.N. 1166 | M.P. 762 (Integración Sensorial, Floortime, CAA, Neurodesarrollo)
 3. **Lic. Jimena Viviana Delmoral Juárez** — Licenciada en Psicología (UBA)
-   - MP 74237 · RNP 340.721
+   - M.P. 74237
 4. **Lic. María Eugenia Martín** — Licenciada en Psicopedagogía
-   - MP 259.292 (Dificultades Específicas del Aprendizaje DEA, Evaluación y Clínica Infanto-Juvenil)
+   - M.P. 259.292 (Dificultades Específicas del Aprendizaje DEA, Evaluación y Clínica Infanto-Juvenil)
 5. **Prof. Matías Ezequiel Mendoza ("Caqui")** — Profesor Nacional de Educación Física
    - Actividad Física Adaptada & Salud Motriz (Docente Terciario en Actividad Física Adaptada, +10 años de trayectoria)
+
+### Estándar de Visualización de Matrículas (M.N. / M.P.)
+- **Fichas y tarjetas visuales:** Usar siempre mayúsculas y puntos (`M.N.` y `M.P.`) separadas por barra `|` (ej: `M.N. 12.345 | M.P. 67.890`).
+- **Accesibilidad y SEO:** Implementar con etiqueta semántica `<abbr title="Matrícula Nacional">M.N.</abbr>` y `<abbr title="Matrícula Provincial">M.P.</abbr>`.
+- **Cero saturación administrativa:** No incluir números de registros internos (RNP, CUIT, códigos de prestador) en tarjetas públicas; alcanzan y sobran M.N./M.P. para generar confianza y posicionamiento.
+- **Textos institucionales:** Utilizar la redacción natural completa (*"Matrícula Nacional y Matrícula Provincial habilitante"*) en secciones de cobertura, reintegros y cabecera de equipo para reforzar palabras clave completas.
 
 ---
 
