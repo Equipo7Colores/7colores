@@ -22,11 +22,17 @@ Sitio estático, sin frameworks ni CDNs, optimizado para carga instantánea y SE
 | :-- | :-- | :-- |
 | `assets/fte_hd_cartel_1600.jpg` | Fachada Sede Central (Hero LCP) | 1600 × 1025 |
 | `assets/abordaje-integral.webp` | Sección Abordaje (Intervención y juego) | 600 × 400 |
-| `assets/abordaje-clinico.webp` | Sección Abordaje (Clínica y psicopedagogía) | 600 × 424 |
+| `assets/instalacion-sala-sensorial_7c.webp` | Sección Abordaje (Sala sensorial con mural Siete Colores) | 600 × 424 |
+| `assets/instalacion-sala-sensorial.webp` | Galería de Instalaciones (Sala de T.O. e Integración Sensorial) | 600 × 800 |
+| `assets/instalacion-recepcion.webp` | Galería de Instalaciones (Sala de espera y recepción de familias) | 800 × 600 |
+| `assets/instalacion-sala-psicomotricidad.webp` | Galería de Instalaciones (Sala de psicomotricidad y motriz) | 450 × 600 |
+| `assets/instalacion-consultorio-psicopedagogia.webp` | Galería de Instalaciones (Consultorio de psicopedagogía) | 600 × 800 |
+| `assets/instalacion-consultorio-clinico.webp` | Galería de Instalaciones (Consultorio terapéutico individual) | 800 × 600 |
 | `assets/servicio-*.webp` | Fotos de las 8 especialidades terapéuticas | 600–700 × ~400 |
-| `assets/adriana-rotela.webp` | Ficha Lic. Adriana Rotela | 400 × 400 |
-| `assets/monica-belottini.webp` | Ficha Lic. Mónica Belottini | 400 × 400 |
-| `assets/jimena-delmoral.webp` | Ficha Lic. Jimena Delmoral | 400 × 400 |
+| `assets/adriana-rotela.webp` | Ficha Lic. Adriana Rotela (Directora) | 400 × 400 |
+| `assets/monica-belottini.webp` | Ficha Lic. Mónica Belottini (Terapia Ocupacional) | 400 × 400 |
+| `assets/jimena-delmoral.webp` | Ficha Lic. Jimena Delmoral (Psicología UBA) | 400 × 400 |
+| `assets/mariaeugenia-martin.webp` | Ficha Lic. María Eugenia Martín (Psicopedagogía) | 400 × 400 |
 | `assets/isotipo.webp` | Logo del header en móvil y favicon webp | 120 × 91 |
 | `assets/logo-horizontal.webp` | Logo del header en desktop y hero | 768 × 191 |
 | `assets/apple-touch-icon.png` | Icono app PWA y favicon png | 323 × 246 |

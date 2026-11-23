@@ -35,11 +35,15 @@ Documento de instrucciones, contexto y bitácora técnica de desarrollo para Ant
 
 ## 4. Equipo Profesional Acreditado (`#equipo`)
 1. **Lic. Adriana Griselda Rotela** — Directora Institucional / Terapista Ocupacional
-   - MN 970 · MP 100802 · RNP 264977 · CUIT 27-23103863-4
+   - MN 970 · MP 100802 · RNP 264977
 2. **Lic. Mónica Susana Belottini** — Terapista Ocupacional / Estimulación Temprana
    - MN 1166 · MP 762 (Integración Sensorial, Floortime, CAA, Neurodesarrollo)
 3. **Lic. Jimena Viviana Delmoral Juárez** — Licenciada en Psicología (UBA)
-   - MP 74237 · RNP 340.721 · CUIT 27-31604364-5
+   - MP 74237 · RNP 340.721
+4. **Lic. María Eugenia Martín** — Licenciada en Psicopedagogía
+   - MP 259.292 (Dificultades Específicas del Aprendizaje DEA, Evaluación y Clínica Infanto-Juvenil)
+5. **Prof. Matías Ezequiel Mendoza ("Caqui")** — Profesor Nacional de Educación Física
+   - Actividad Física Adaptada & Salud Motriz (Docente Terciario en Actividad Física Adaptada, +10 años de trayectoria)
 
 ---
 
