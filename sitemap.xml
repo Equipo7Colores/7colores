@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Siete Colores - Equipo Terapéutico en Burzaco -->
-  <!-- Alojamiento actual en Vercel: https://7colores.vercel.app/ -->
-  <!-- (Cuando se conecte el dominio definitivo, actualizar la URL aquí) -->
+  <!-- Dominio oficial en producción: https://equipo7colores.com.ar/ -->
   <url>
-    <loc>https://7colores.vercel.app/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://equipo7colores.com.ar/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>

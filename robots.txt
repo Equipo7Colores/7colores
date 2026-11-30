@@ -1,8 +1,7 @@
 # Robots.txt para Siete Colores - Equipo Terapéutico
-# Alojamiento en Vercel: https://7colores.vercel.app/
-# (Cuando se conecte el dominio definitivo, actualizar la URL del Sitemap)
+# Dominio oficial: https://equipo7colores.com.ar/
 
 User-agent: *
 Allow: /
 
-Sitemap: https://7colores.vercel.app/sitemap.xml
+Sitemap: https://equipo7colores.com.ar/sitemap.xml

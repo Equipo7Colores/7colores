@@ -9,7 +9,7 @@ Documento de instrucciones, contexto y bitácora técnica de desarrollo para Ant
 - **Rubro:** Espacio interdisciplinario de salud, neurodesarrollo y clínica para infancias, jóvenes y adultos.
 - **Sede Física:** Joaquín V. González 1061, Burzaco, Almirante Brown, Prov. de Buenos Aires.
 - **Tecnología:** HTML5 semántico, CSS3 compilado (Tailwind tokens), JavaScript nativo (cero dependencias externas, sin CDNs pesados).
-- **Despliegue Oficial en Vercel:** [https://7colores.vercel.app/](https://7colores.vercel.app/)
+- **Dominio Oficial en Producción:** [https://equipo7colores.com.ar/](https://equipo7colores.com.ar/) *(Vercel: `https://7colores.vercel.app/`)*
 - **Repositorio Oficial en GitHub:** [https://github.com/Equipo7Colores/7colores.git](https://github.com/Equipo7Colores/7colores.git) (rama `main`).
 - **Contacto Oficial Centralizado:** WhatsApp `+54 9 11 5796-7152` (`https://wa.me/5491157967152`).
 - **Canal Oficial de YouTube:** [@equipo7colores](https://www.youtube.com/@equipo7colores) (`https://www.youtube.com/@equipo7colores`).
