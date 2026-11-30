@@ -44,6 +44,10 @@ Documento de instrucciones, contexto y bitácora técnica de desarrollo para Ant
    - M.P. 259.292 (Dificultades Específicas del Aprendizaje DEA, Evaluación y Clínica Infanto-Juvenil)
 5. **Prof. Matías Ezequiel Mendoza ("Caqui")** — Profesor Nacional de Educación Física
    - Actividad Física Adaptada & Salud Motriz (Docente Terciario en Actividad Física Adaptada, +10 años de trayectoria)
+6. **Lic. Vanesa Soledad Paz** — Licenciada en Psicología
+   - Psicología Clínica, Regulación Emocional y Orientación Familiar *(matrícula pendiente de carga)*
+7. **Lic. Gabriela Judith Colamarino** — Licenciada en Psicopedagogía
+   - Psicopedagogía Clínica, Evaluación y Acompañamiento Escolar *(matrícula pendiente de carga)*
 
 ### Estándar de Visualización de Matrículas (M.N. / M.P.)
 - **Fichas y tarjetas visuales:** Usar siempre mayúsculas y puntos (`M.N.` y `M.P.`) separadas por barra `|` (ej: `M.N. 12.345 | M.P. 67.890`).
