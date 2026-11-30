@@ -45,7 +45,7 @@ Documento de instrucciones, contexto y bitácora técnica de desarrollo para Ant
 5. **Prof. Matías Ezequiel Mendoza ("Caqui")** — Profesor Nacional de Educación Física
    - Actividad Física Adaptada & Salud Motriz (Docente Terciario en Actividad Física Adaptada, +10 años de trayectoria)
 6. **Lic. Vanesa Soledad Paz** — Licenciada en Psicología
-   - Psicología Clínica, Regulación Emocional y Orientación Familiar *(matrícula pendiente de carga)*
+   - M.P. 73.006 (Psicología Clínica, Regulación Emocional y Orientación Familiar)
 7. **Lic. Gabriela Judith Colamarino** — Licenciada en Psicopedagogía
    - Psicopedagogía Clínica, Evaluación y Acompañamiento Escolar *(matrícula pendiente de carga)*
 
