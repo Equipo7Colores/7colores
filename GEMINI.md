@@ -38,8 +38,8 @@ Documento de instrucciones, contexto y bitácora técnica de desarrollo para Ant
    - M.N. 970 | M.P. 100802
 2. **Lic. Mónica Susana Belottini** — Terapista Ocupacional / Estimulación Temprana
    - M.N. 1166 | M.P. 762 (Integración Sensorial, Floortime, CAA, Neurodesarrollo)
-3. **Lic. Jimena Viviana Delmoral Juárez** — Licenciada en Psicología (UBA)
-   - M.P. 74237
+3. **Lic. Jimena Viviana Delmoral Juárez** — Lic. en Psicología (UBA) · Prof. de Educación Especial en Discapacidad Intelectual · Prof. de Educación Física
+   - M.P. 74237 · Docente de educación terciaria y universitaria
 4. **Lic. María Eugenia Martín** — Licenciada en Psicopedagogía
    - M.P. 259.292 (Dificultades Específicas del Aprendizaje DEA, Evaluación y Clínica Infanto-Juvenil)
 5. **Prof. Matías Ezequiel Mendoza ("Caqui")** — Profesor Nacional de Educación Física
