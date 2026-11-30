@@ -34,7 +34,7 @@ Documento de instrucciones, contexto y bitácora técnica de desarrollo para Ant
 ---
 
 ## 4. Equipo Profesional Acreditado (`#equipo`)
-1. **Lic. Adriana Griselda Rotela** — Directora Institucional / Terapista Ocupacional
+1. **Lic. Adriana Griselda Rotela** — Coordinadora / Terapista Ocupacional
    - M.N. 970 | M.P. 100802
 2. **Lic. Mónica Susana Belottini** — Terapista Ocupacional / Estimulación Temprana
    - M.N. 1166 | M.P. 762 (Integración Sensorial, Floortime, CAA, Neurodesarrollo)
